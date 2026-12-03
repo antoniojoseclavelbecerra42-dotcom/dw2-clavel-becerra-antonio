@@ -18,10 +18,10 @@ La carpeta `a1-es6` contiene `index.html` y `app.js`. El código usa `const` y `
 
 ## Explicación propia
 
-En esta actividad practiqué cómo declarar datos con `const` y `let`.
-Usé funciones flecha y template literals para construir mensajes de forma clara.
-Con destructuring accedí a propiedades del objeto y con spread combiné dos arrays.
-Así comprendí cómo aplicar estas características de ES6 en un ejemplo sencillo.
+- Practiqué cómo declarar datos con `const` y `let`.
+- Usé funciones flecha y template literals para construir mensajes de forma clara.
+- Con destructuring accedí a propiedades del objeto y con spread combiné dos arrays.
+- Comprendí cómo aplicar estas características de ES6 en un ejemplo sencillo.
 
 ## Captura de la página
 
